@@ -3,28 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Observatorio Profundo · Archivo 25 y 26 de Diciembre</title>
-  <!-- EASTER EGG EN CÓDIGO: Si llegaste hasta aquí, la coordenada secreta es ECLIPSE-26. -->
+  <title>Bitácora de Luz · 25 y 26 de Diciembre</title>
+  <!-- COORDENADA OCULTA: ECLIPSE-26 | Si lees esto, ya vas un paso adelante. -->
   <style>
     :root {
-      --bg: #050711;
-      --panel: rgba(255, 255, 255, 0.045);
+      --bg: #050712;
+      --panel: rgba(255, 255, 255, 0.048);
       --border: rgba(255, 255, 255, 0.12);
-      --text: #eef2ff;
-      --muted: rgba(238, 242, 255, 0.78);
-      --accent: #9fb0ff;
-      --warm: #ffd09b;
-      --glow: rgba(159, 176, 255, 0.25);
+      --text: #f1f4ff;
+      --muted: rgba(241, 244, 255, 0.8);
+      --accent: #a6b7ff;
+      --warm: #ffd39e;
+      --rose: #ff9eb8;
+      --glow: rgba(166, 183, 255, 0.24);
     }
     body.ir-mode {
-      --bg: #120408;
-      --panel: rgba(255, 86, 120, 0.07);
-      --border: rgba(255, 120, 145, 0.24);
-      --text: #ffe9ee;
-      --muted: rgba(255, 220, 228, 0.8);
+      --bg: #14040a;
+      --panel: rgba(255, 92, 128, 0.08);
+      --border: rgba(255, 130, 158, 0.26);
+      --text: #ffecf1;
+      --muted: rgba(255, 224, 232, 0.84);
       --accent: #ff6b8b;
-      --warm: #ffb86c;
-      --glow: rgba(255, 107, 139, 0.32);
+      --warm: #ffbe76;
+      --rose: #ffd1dc;
+      --glow: rgba(255, 107, 139, 0.34);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -32,34 +34,34 @@
       margin: 0;
       background:
         radial-gradient(circle at 12% 8%, var(--glow), transparent 36%),
-        radial-gradient(circle at 88% 20%, rgba(255, 180, 115, 0.11), transparent 34%),
-        radial-gradient(circle at 50% 90%, rgba(112, 68, 210, 0.15), transparent 45%),
+        radial-gradient(circle at 88% 18%, rgba(255, 184, 118, 0.12), transparent 35%),
+        radial-gradient(circle at 50% 92%, rgba(124, 72, 214, 0.16), transparent 46%),
         var(--bg);
       color: var(--text);
       font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      line-height: 1.78;
-      transition: background 0.4s ease, color 0.3s ease;
+      line-height: 1.82;
+      transition: background 0.45s ease, color 0.3s ease;
     }
     .progress-wrap {
       position: fixed;
       top: 0; left: 0; right: 0;
       height: 4px;
-      background: rgba(255,255,255,0.06);
-      z-index: 50;
+      background: rgba(255, 255, 255, 0.06);
+      z-index: 60;
     }
     .progress-bar {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, var(--accent), var(--warm));
+      background: linear-gradient(90deg, var(--accent), var(--rose), var(--warm));
     }
     .wrap {
       max-width: 900px;
       margin: 0 auto;
-      padding: 54px 22px 100px;
+      padding: 56px 22px 110px;
     }
     header {
       text-align: center;
-      padding: 36px 18px 44px;
+      padding: 38px 18px 46px;
       border-bottom: 1px solid var(--border);
       margin-bottom: 30px;
     }
@@ -70,19 +72,19 @@
       text-transform: uppercase;
       color: var(--accent);
       border: 1px solid var(--border);
-      padding: 6px 14px;
+      padding: 7px 15px;
       border-radius: 999px;
       cursor: pointer;
       user-select: none;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
     h1 {
-      font-size: clamp(2.1rem, 5vw, 3.3rem);
-      line-height: 1.12;
+      font-size: clamp(2.1rem, 5vw, 3.35rem);
+      line-height: 1.13;
       margin: 0 0 16px;
     }
     .lead {
-      max-width: 700px;
+      max-width: 720px;
       margin: 0 auto 24px;
       color: var(--muted);
       font-size: 1.08rem;
@@ -94,11 +96,11 @@
       justify-content: center;
     }
     .controls input {
-      min-width: 240px;
+      min-width: 250px;
       padding: 11px 16px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: rgba(0,0,0,0.35);
+      background: rgba(0, 0, 0, 0.35);
       color: var(--text);
       outline: none;
     }
@@ -130,13 +132,13 @@
     article.chapter {
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 32px 28px;
-      margin-bottom: 24px;
+      border-radius: 24px;
+      padding: 34px 30px;
+      margin-bottom: 26px;
     }
     .tag {
       font-size: 11px;
-      letter-spacing: 2.2px;
+      letter-spacing: 2.3px;
       text-transform: uppercase;
       color: var(--warm);
       display: block;
@@ -144,10 +146,21 @@
     }
     h2 {
       margin: 0 0 14px;
-      font-size: 1.55rem;
+      font-size: 1.58rem;
       line-height: 1.25;
     }
     p { margin: 0 0 14px; color: var(--muted); }
+    .poem {
+      margin: 18px 0;
+      padding: 18px 22px;
+      border-left: 3px solid var(--rose);
+      background: rgba(255, 158, 184, 0.07);
+      border-radius: 0 16px 16px 0;
+      color: var(--text);
+      font-style: italic;
+      white-space: pre-line;
+      line-height: 1.85;
+    }
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -155,35 +168,26 @@
       margin-top: 16px;
     }
     .card {
-      background: rgba(0,0,0,0.28);
+      background: rgba(0, 0, 0, 0.28);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 16px;
     }
     .card strong { display: block; color: #fff; margin-bottom: 6px; }
-    .quote {
-      margin-top: 16px;
-      padding: 14px 18px;
-      border-left: 3px solid var(--accent);
-      background: rgba(159, 176, 255, 0.08);
-      border-radius: 0 12px 12px 0;
-      color: var(--text);
-      font-style: italic;
-    }
     .vault {
       display: none;
-      margin-top: 28px;
-      padding: 28px;
-      border-radius: 22px;
+      margin-top: 30px;
+      padding: 30px;
+      border-radius: 24px;
       border: 1px solid var(--warm);
-      background: radial-gradient(circle at top, rgba(255, 208, 155, 0.16), rgba(0, 0, 0, 0.55));
+      background: radial-gradient(circle at top, rgba(255, 211, 158, 0.18), rgba(0, 0, 0, 0.6));
     }
     .vault.open { display: block; }
     footer {
       text-align: center;
-      margin-top: 42px;
-      padding: 36px 24px;
-      border-radius: 22px;
+      margin-top: 46px;
+      padding: 38px 26px;
+      border-radius: 24px;
       border: 1px solid var(--border);
       background: var(--panel);
     }
@@ -195,188 +199,229 @@
 
   <main class="wrap">
     <header>
-      <div class="badge" id="seal" title="Señal privada">SECTOR 25·26 · FRECUENCIA ABIERTA</div>
-      <h1>Atlas Extendido de Luz, Tiempo y Espacio</h1>
+      <div class="badge" id="seal" title="Pulsa 5 veces para alterar la frecuencia">SECTOR 25·26 · PARA TI</div>
+      <h1>Atlas de Luz, Tiempo y Nosotros</h1>
       <p class="lead">
-        Compendio profundo con física, astronomía, historia de exploraciones y detalles que rara vez se cuentan.
-        Léelo con calma; hay capas ocultas para quien curiosea más allá de la superficie.
+        Esta página es tuya. Aquí cada dato del espacio se volvió verso, cada órbita es un recuerdo
+        de estos nueve meses hablando y cada párrafo guarda un pedazo de lo que siento por ti,
+        sin apuros, entre el 25 y el 26 de diciembre.
       </p>
       <div class="controls">
-        <input id="search" type="search" placeholder="Filtrar capítulos (ej. luz, tiempo, marte...)" />
+        <input id="search" type="search" placeholder="Busca un tema o prueba una clave..." />
         <button id="irBtn" type="button">Cambiar a espectro infrarrojo</button>
       </div>
       <nav class="toc" aria-label="Capítulos">
         <a href="#c1">01 Luz</a>
-        <a href="#c2">02 Sonido</a>
+        <a href="#c2">02 Silencio</a>
         <a href="#c3">03 Escalas</a>
         <a href="#c4">04 Química</a>
         <a href="#c5">05 Relatividad</a>
         <a href="#c6">06 Espectro</a>
-        <a href="#c7">07 Estrellas</a>
+        <a href="#c7">07 Constelaciones</a>
         <a href="#c8">08 Exoplanetas</a>
-        <a href="#c9">09 Sondas</a>
+        <a href="#c9">09 Voyager</a>
         <a href="#c10">10 Agujeros negros</a>
-        <a href="#c11">11 Clima cósmico</a>
+        <a href="#c11">11 Magnetosfera</a>
         <a href="#c12">12 Horizonte</a>
       </nav>
     </header>
 
-    <article class="chapter" id="c1" data-tags="luz fotones sol luna años luz velocidad">
-      <span class="tag">Capítulo 01 · Fotones</span>
-      <h2>La física del retraso: mirar el universo es viajar hacia atrás</h2>
+    <article class="chapter" id="c1" data-tags="luz fotones sol luna pasado retraso">
+      <span class="tag">Capítulo 01 · El retraso de la luz</span>
+      <h2>Mirar el cielo es leer cartas escritas antes</h2>
       <p>
-        En el vacío, la luz avanza a 299.792,458 km/s, el límite de velocidad causal del universo.
-        Eso convierte a cada telescopio en una máquina del tiempo pasiva. Un fotón que nace en el núcleo
-        del Sol puede tardar decenas de miles de años rebotando en el plasma interior antes de escapar;
-        una vez libre, cruza los 150 millones de kilómetros hasta la Tierra en unos 8 minutos y 20 segundos.
+        La luz viaja a unos 299.792 km/s, pero ni siquiera ella llega sin demora. La Luna nos responde
+        en poco más de un segundo; el Sol tarda unos 8 minutos y 20 segundos en tocarnos la piel.
+        A veces pienso en nuestros nueve meses como en esa luz: cada palabra que nos dijimos viajó
+        por dentro, se acomodó en el tiempo y hoy sigue alumbrando este tramo.
       </p>
-      <p>
-        En la galaxia de Andrómeda (M31), la luz que entra hoy a un sensor comenzó su viaje cuando en la Tierra
-        todavía no existía la humanidad moderna. No existe un "ahora" simultáneo en todo el cosmos.
-      </p>
-      <div class="quote">Entre la emisión y la llegada siempre cabe una historia completa.</div>
+      <div class="poem">Ocho minutos tarda el Sol en llegar,
+y aun así nos encuentra cada mañana;
+así tu nombre cruzó mi distancia
+hasta volverse mi forma de mirar.</div>
     </article>
 
-    <article class="chapter" id="c2" data-tags="sonido vacio pulsares ondas vibracion">
-      <span class="tag">Capítulo 02 · Acústica</span>
-      <h2>El silencio absoluto y las frecuencias traducidas</h2>
+    <article class="chapter" id="c2" data-tags="sonido vacio pulsares ritmo silencio">
+      <span class="tag">Capítulo 02 · El silencio cósmico</span>
+      <h2>Donde no hay aire, queda el compás</h2>
       <p>
-        Las ondas mecánicas necesitan materia para propagarse. En el medio interestelar, con apenas unos pocos
-        átomos por centímetro cúbico, no hay un medio continuo para que vibre un tímpano. Sin embargo,
-        el plasma magnetizado, las ondas de presión en cúmulos de galaxias y los campos gravitacionales
-        sí generan oscilaciones medibles.
+        En el vacío espacial no viajan las ondas sonoras comunes, pero los púlsares giran con una
+        regularidad que parece latido y los astrónomos traducen campos magnéticos en música.
+        Cuando el mundo afuera hace ruido o cuando nos toca guardar silencio, a mí me basta saber
+        que seguimos en la misma frecuencia.
+      </p>
+      <div class="poem">No necesita aire el universo
+para sostener un pulso verdadero;
+en el silencio más hondo y entero
+siempre hay un ritmo que nos vuelve verso.</div>
+    </article>
+
+    <article class="chapter" id="c3" data-tags="escalas planetas venus tierra luna distancia">
+      <span class="tag">Capítulo 03 · Escalas imposibles</span>
+      <h2>La distancia que cabe entre dos latidos</h2>
+      <p>
+        Entre la Tierra y la Luna cabrían todos los demás planetas del sistema solar puestos en fila.
+        Venus gira tan despacio que su día dura más que su año; Urano rueda de lado.
+        La física nos enseña que lo enorme no siempre es frío: a veces es solo el espacio necesario
+        para que dos trayectorias se reconozcan.
       </p>
       <div class="cards">
-        <div class="card"><strong>Púlsares</strong><span>Faros rotatorios con cadencias de milisegundos que superan la estabilidad de muchos relojes.</span></div>
-        <div class="card"><strong>Sonificación</strong><span>Traducción de datos de rayos X o radio a frecuencias audibles para detectar patrones.</span></div>
+        <div class="card"><strong>Venus</strong><span>Un día más largo que su año, como las tardes que se quedan grabadas.</span></div>
+        <div class="card"><strong>Urano</strong><span>Inclinado de lado, recordando que no hay una sola forma de girar.</span></div>
       </div>
+      <div class="poem">Caben mundos enteros en el tramo
+que separa el deseo de la espera,
+pero ningún planeta me convence
+como el lugar donde tu voz me espera.</div>
     </article>
 
-    <article class="chapter" id="c3" data-tags="escalas planetas venus tierra luna sistema solar">
-      <span class="tag">Capítulo 03 · Proporciones</span>
-      <h2>Geometría del sistema solar</h2>
+    <article class="chapter" id="c4" data-tags="quimica atomos hierro supernovas origen">
+      <span class="tag">Capítulo 04 · Química estelar</span>
+      <h2>El mismo polvo que encendió el origen</h2>
       <p>
-        Las ilustraciones escolares comprimen distancias para que quepan en una lámina, pero la realidad es
-        casi todo vacío. Entre la órbita de la Tierra y la Luna caben todos los demás planetas del sistema
-        solar alineados, y la órbita de Neptuno es tan amplia que la luz tarda más de cuatro horas en recorrerla.
+        El hierro de nuestra sangre, el calcio de los huesos y el oxígeno que respiramos nacieron en
+        estrellas antiguas que explotaron para sembrar vida. Decir que me gustas no es metáfora
+        barata: es reconocer que la misma historia que armó galaxias terminó reuniéndonos aquí.
       </p>
-      <p>
-        Venus rota en sentido retrógrado y tan lento que su día sidéreo supera a su año orbital. Urano, por su
-        parte, rueda de lado con una inclinación axial cercana a los 98 grados, produciendo estaciones de décadas.
-      </p>
+      <div class="poem">Hubo un fuego remoto que se abrió
+para dejar caer hierro y memoria;
+de ese polvo cansado de esperar
+nació la parte más linda de mi historia.</div>
     </article>
 
-    <article class="chapter" id="c4" data-tags="quimica atomos hierro carbono supernovas nucleosintesis">
-      <span class="tag">Capítulo 04 · Núcleosintesis</span>
-      <h2>Forja estelar y memoria atómica</h2>
+    <article class="chapter" id="c5" data-tags="relatividad tiempo gravedad relojes gps">
+      <span class="tag">Capítulo 05 · Relatividad</span>
+      <h2>El reloj no manda igual en todas partes</h2>
       <p>
-        La fusión en estrellas como el Sol transforma hidrógeno en helio. Los elementos más pesados que el
-        hierro requieren entornos extremos: captura rápida de neutrones en supernovas de colapso o fusiones
-        de estrellas de neutrones, donde se sintetizan oro, platino y yodo.
+        La gravedad curva el tiempo y los satélites GPS tienen que corregir sus relojes todos los días.
+        Hay horas de diciembre que pasan lentas y otras que se van de largo en un suspiro, pero
+        ninguna ecuación logra borrar lo que significó haber empezado a hablar contigo.
       </p>
-      <div class="quote">Cada átomo estable de tu cuerpo tiene un pasaporte más antiguo que cualquier calendario.</div>
+      <div class="poem">Dobla el tiempo la masa del abismo,
+y se estira un segundo o se deshace;
+contigo el calendario pierde el pulso
+y solo importa el instante que renace.</div>
     </article>
 
-    <article class="chapter" id="c5" data-tags="relatividad tiempo gravedad gps einstein">
-      <span class="tag">Capítulo 05 · Espaciotiempo</span>
-      <h2>Dilatación gravitacional y relojes en órbita</h2>
+    <article class="chapter" id="c6" data-tags="espectro infrarrojo rayos x invisible">
+      <span class="tag">Capítulo 06 · Luz invisible</span>
+      <h2>Lo que no se ve también existe</h2>
       <p>
-        La relatividad general predice que los relojes corren más lento en pozos gravitatorios profundos,
-        mientras que la relatividad especial añade el efecto de la velocidad orbital. Los satélites de navegación
-        deben compensar ambos efectos cada día para mantener precisiones métricas en tierra.
+        El ojo humano solo capta una franja diminuta del espectro. El infrarrojo atraviesa el polvo
+        donde nacen estrellas; los rayos X delatan lo que ocurre en silencio. Lo mismo pasa con el
+        cariño: no todo se mide en lo que se muestra de frente.
       </p>
+      <div class="poem">Detrás de la penumbra más cerrada
+guarda el infrarrojo su calor;
+así hay verdades que no piden foco
+para alumbrar por dentro al corazón.</div>
     </article>
 
-    <article class="chapter" id="c6" data-tags="espectro infrarrojo ultravioleta rayos x microondas">
-      <span class="tag">Capítulo 06 · Espectro</span>
-      <h2>Lo que el ojo descarta</h2>
+    <article class="chapter" id="c7" data-tags="constelaciones estrellas paralaje mapas">
+      <span class="tag">Capítulo 07 · Constelaciones</span>
+      <h2>Vecinas solo en nuestra mirada</h2>
       <p>
-        El rango visible abarca apenas de ~380 a ~750 nanómetros. El fondo cósmico de microondas es el eco
-        térmico más antiguo observable; el infrarrojo atraviesa nubes moleculares opacas; los rayos X revelan
-        acreción extrema alrededor de objetos compactos.
+        Las estrellas de una constelación rara vez están cerca entre sí; están separadas por cientos
+        de años luz en profundidad, pero desde aquí forman un dibujo. Nosotros también hemos armado
+        nuestro propio mapa con coincidencias que nadie más entendería.
       </p>
+      <div class="poem">No se tocan las luces del dibujo,
+separadas por siglos y por nada,
+y aun así nos regalan la figura
+donde descansa entera la mirada.</div>
     </article>
 
-    <article class="chapter" id="c7" data-tags="estrellas constelaciones paralaje magnitud">
-      <span class="tag">Capítulo 07 · Cartografía</span>
-      <h2>Constelaciones: ilusión de cercanía</h2>
-      <p>
-        Dos estrellas vecinas en el cielo pueden estar separadas por cientos de años luz en profundidad.
-        Con el tiempo, sus movimientos propios deforman las figuras tradicionales: en decenas de miles de años,
-        las constelaciones ya no se parecerán a los mapas actuales.
-      </p>
-    </article>
-
-    <article class="chapter" id="c8" data-tags="exoplanetas transitos velocidad radial atmosferas">
+    <article class="chapter" id="c8" data-tags="exoplanetas transitos atmosferas mundos">
       <span class="tag">Capítulo 08 · Otros mundos</span>
-      <h2>Mundos detectados por sombras</h2>
+      <h2>Descubrir a alguien por su sombra</h2>
       <p>
-        Miles de exoplanetas han sido confirmados midiendo diminutas caídas de brillo cuando cruzan frente a
-        su estrella. La espectroscopía de transmisión permite analizar la luz filtrada por sus atmósferas y
-        detectar vapor de agua, metano o dióxido de carbono.
+        Miles de exoplanetas se hallan cuando cruzan frente a su estrella y bajan un poco su brillo.
+        A veces uno conoce a otra persona en los detalles mínimos: en cómo cambia el tono, en cómo
+        vuelve, en cómo se queda.
       </p>
+      <div class="poem">Basta un cruce sutil ante la llama
+para saber que un mundo está pasando;
+así noté tu órbita en mi vida
+mucho antes de entender qué estaba amando.</div>
     </article>
 
-    <article class="chapter" id="c9" data-tags="sondas voyager viajero interestelar disco">
-      <span class="tag">Capítulo 09 · Exploración</span>
-      <h2>Mensajeros más allá de la heliosfera</h2>
+    <article class="chapter" id="c9" data-tags="voyager sondas interestelar memoria">
+      <span class="tag">Capítulo 09 · Mensajeros</span>
+      <h2>Llevar un disco hacia lo desconocido</h2>
       <p>
-        Las sondas Voyager cruzaron la heliopausa para entrar al espacio interestelar llevando registros de
-        sonidos, imágenes y coordenadas de la Tierra. Su energía nuclear disminuirá gradualmente hasta
-        apagar sus instrumentos, pero su trayectoria continuará durante eones.
+        Las sondas Voyager salieron de la heliosfera llevando grabaciones de la Tierra con la esperanza
+        de que algún día alguien escuche. Este archivo es mi versión casera de ese disco: un intento
+        de guardar lo que sentimos para que no se pierda con los años.
       </p>
+      <div class="poem">Viaja un eco de bronce por el frío
+con la terca ilusión de ser oído;
+yo te dejo este mapa de palabras
+por si el tiempo nos cambia de latido.</div>
     </article>
 
-    <article class="chapter" id="c10" data-tags="agujeros negros horizonte singularidad sombras">
+    <article class="chapter" id="c10" data-tags="agujeros negros horizonte anillos">
       <span class="tag">Capítulo 10 · Gravedad extrema</span>
-      <h2>Horizontes de eventos y anillos de fotones</h2>
+      <h2>El borde donde todo gira</h2>
       <p>
-        La interferometría de muy larga línea de base ha permitido resolver sombras de agujeros negros
-        supermasivos. Alrededor de ellos, la curvatura extrema desvía la luz de tal forma que se observan
-        regiones traseras del disco de acreción proyectadas arriba y abajo.
+        Alrededor de un agujero negro, la luz se curva tanto que puedes ver la parte de atrás del
+        disco brillando arriba y abajo. No todo lo intenso destruye; a veces solo te obliga a mirar
+        desde ángulos que antes no conocías.
       </p>
+      <div class="poem">Gira la luz al borde del abismo
+y se dibuja en halo y en corona;
+no hay vértigo más hondo ni más claro
+que el centro donde el alma te perdona.</div>
     </article>
 
-    <article class="chapter" id="c11" data-tags="clima espacial viento solar auroras magnetosfera">
-      <span class="tag">Capítulo 11 · Magnetosfera</span>
-      <h2>Tormentas solares y escudos invisibles</h2>
+    <article class="chapter" id="c11" data-tags="magnetosfera viento solar auroras">
+      <span class="tag">Capítulo 11 · Clima estelar</span>
+      <h2>Cuando el sol golpea y nace el color</h2>
       <p>
-        Las eyecciones de masa coronal lanzan plasma magnetizado hacia la Tierra. Cuando interactúa con el
-        campo magnético terrestre, canaliza partículas hacia las latitudes altas y enciende cortinas de luz
-        en la atmósfera superior.
+        Las tormentas solares chocan contra el campo magnético de la Tierra y encienden auroras en el
+        cielo. Las sacudidas de este año no apagaron la chispa; en los días buenos, dejaron un rastro
+        imposible de confundir.
       </p>
+      <div class="poem">Choca el viento solar contra el escudo
+y el norte se convierte en acuarela;
+que no borre el invierno ni la prisa
+la luz que en tu recuerdo aún desvela.</div>
     </article>
 
-    <article class="chapter" id="c12" data-tags="horizonte cosmologia expansion vacio">
+    <article class="chapter" id="c12" data-tags="horizonte expansion futuro cierre">
       <span class="tag">Capítulo 12 · Horizonte</span>
-      <h2>Un universo en expansión acelerada</h2>
+      <h2>Más allá de lo que hoy alcanza la vista</h2>
       <p>
-        Más allá del universo observable podría existir infinita extensión adicional. Que no podamos verla
-        no significa que esté vacía: solo implica que la luz de esas regiones aún no ha tenido tiempo de
-        cruzar la distancia cósmica.
+        El universo sigue expandiéndose más allá de lo que podemos ver hoy. El 25 y el 26 de diciembre
+        cierran una vuelta, pero no agotan el cielo. Gracias por haber sido parte de este viaje.
       </p>
-      <div class="quote">A veces lo más importante ocurre justo fuera del campo de visión inmediato.</div>
+      <div class="poem">Se ensancha el horizonte cada noche
+sin pedirle permiso a la distancia;
+siempre habrá un 26 donde te busque
+la parte más leal de mi constancia.</div>
     </article>
 
     <section class="vault" id="vault">
       <span class="tag">Easter Egg Desbloqueado</span>
-      <h2>Bóveda de frecuencia 26·12</h2>
+      <h2>Bóveda secreta · 25 y 26 de diciembre</h2>
       <p id="vaultText">
-        Encontraste la ruta oculta. Entre tantas órbitas, coincidencias y segundos de luz, gracias por
-        seguir el rastro hasta el final de este archivo.
+        Encontraste la capa oculta. Entre tantas órbitas y nueve meses de palabras, gracias por llegar
+        hasta el fondo de esta página.
       </p>
     </section>
 
     <footer>
       <h2>25 y 26 de diciembre</h2>
       <p>
-        Archivo completo. Si quieres seguir jugando con las capas ocultas, prueba escribir <strong>ECLIPSE</strong>
-        en el buscador, toca el sello superior 5 veces o ejecuta el código clásico del teclado.
+        Si quieres activar los secretos: escribe <strong>ECLIPSE</strong>, <strong>26</strong> o <strong>9</strong>
+        en el buscador, toca el sello superior <strong>5 veces</strong>, usa el botón infrarrojo o mete el
+        código clásico del teclado.
       </p>
     </footer>
   </main>
 
   <script>
+    console.log("Señal detectada: ECLIPSE-26 · Buscas bien.");
+
     const bar = document.getElementById("bar");
     window.addEventListener("scroll", () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
@@ -404,7 +449,11 @@
     search.addEventListener("input", () => {
       const q = search.value.trim().toLowerCase();
       if (q === "eclipse" || q === "eclipse-26" || q === "26") {
-        unlockVault("Clave ECLIPSE-26 validada. Coordenada secreta abierta para el cierre del 26 de diciembre.");
+        unlockVault("Clave ECLIPSE-26 validada: ni la distancia ni el reloj apagan lo que se sintió este diciembre.");
+      } else if (q === "9" || q === "nueve") {
+        unlockVault("Frecuencia 9 desbloqueada: nueve meses de conversaciones que dejaron huella en mi órbita.");
+      } else if (q === "orbita" || q === "órbita") {
+        unlockVault("Coordenada ÓRBITA: aunque cambien las estaciones, siempre vuelvo a pensar en ti.");
       }
       chapters.forEach((ch) => {
         const hay = (ch.textContent + " " + (ch.dataset.tags || "")).toLowerCase().includes(q);
@@ -417,7 +466,7 @@
       clicks += 1;
       if (clicks >= 5) {
         document.body.classList.add("ir-mode");
-        unlockVault("Modo Supernova activado tras 5 pulsos en el sello. Señal confirmada.");
+        unlockVault("Modo Supernova activado tras 5 pulsos: gracias por haber iluminado este tramo del año.");
         clicks = 0;
       }
     });
@@ -429,7 +478,7 @@
       if (key === konami[pos].toLowerCase()) {
         pos += 1;
         if (pos === konami.length) {
-          unlockVault("Secuencia clásica detectada. Acceso concedido a la bóveda oculta del archivo.");
+          unlockVault("Código clásico confirmado: bóveda abierta para ti en este 25 y 26 de diciembre.");
           pos = 0;
         }
       } else {
