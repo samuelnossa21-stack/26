@@ -463,20 +463,28 @@ la parte más leal de mi constancia.</div>
       }
     });
 
-    const konami = ["ArrowUp","ArrowUp","ArrowDown","ArrowDown","ArrowLeft","ArrowRight","ArrowLeft","ArrowRight","b","a"];
-    let pos = 0;
-    window.addEventListener("keydown", (e) => {
-      const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
-      if (key === konami[pos].toLowerCase()) {
-        pos += 1;
-        if (pos === konami.length) {
-          unlockVault("Código clásico confirmado: bóveda abierta para ti, mi amor, en este 25 y 26 de diciembre.");
-          pos = 0;
-        }
-      } else {
-        pos = 0;
-      }
-    });
+    const konami = [
+  "arrowup","arrowup","arrowdown","arrowdown",
+  "arrowleft","arrowright","arrowleft","arrowright","b","a"
+];
+let pos = 0;
+
+window.addEventListener("keydown", (e) => {
+  // Si está escribiendo en el buscador, no interferimos
+  if (document.activeElement === search) return;
+
+  const key = e.key.toLowerCase();
+  if (key === konami[pos]) {
+    pos += 1;
+    if (pos === konami.length) {
+      unlockVault("Código clásico confirmado: bóveda abierta para ti, mi amor, en este 25 y 26 de diciembre.");
+      pos = 0;
+    }
+  } else {
+    // Si vuelve a empezar con ArrowUp, no pierdas el primer paso
+    pos = key === "arrowup" ? 1 : 0;
+  }
+});
   </script>
 </body>
 </html>
